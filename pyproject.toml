@@ -17,6 +17,10 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 keywords = ["netbox", "netbox-plugin", "inventory"]
+dependencies = [
+    "django",
+    "django_filters"
+]
 
 [project.urls]
 "Homepage" = "https://github.com/ArnesSI/netbox-inventory/"
